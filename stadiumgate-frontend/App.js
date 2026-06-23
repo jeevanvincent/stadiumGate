@@ -18,7 +18,7 @@
 
 import { useState, useEffect, useCallback, useRef } from "react";
 
-const API = "http://stadiumgate.onrender.com/api";
+const API = "https://stadiumgate.onrender.com/api";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // 🎨 DESIGN TOKENS — warm amber/cream palette with teal accents
